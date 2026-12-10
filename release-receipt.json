@@ -1,6 +1,6 @@
 {
   "sourceRepository": "dreaming144/cruisr",
-  "sourceSha": "933690a592c2fb9eaf3443e7a454a9f87f3ff1f7",
+  "sourceSha": "e972ccc7fc081385cc78ecd43301b75257b527af",
   "targetRepository": "dreaming144/cruisr-builds",
   "targetBranch": "main",
   "artifactCount": 20,
@@ -15,7 +15,7 @@
     },
     {
       "name": "Gay0Day.cs3",
-      "sha256": "80b363e21fcfd2c68ad45af6248ff778e7db5f6dc05b4f4a9dbac299023c7b13"
+      "sha256": "2d9468d5e947b2dfca60978973d67d2023b1f9ec1f07ff7ed2f84429638b5f61"
     },
     {
       "name": "GayMaleTube.cs3",
@@ -67,7 +67,7 @@
     },
     {
       "name": "ThisVid.cs3",
-      "sha256": "d321929069f0640180dae9b0785446a2ca76d27fd433b3b0f3800c8b30fbee95"
+      "sha256": "fe4db23de9d5ad7975a2761f2eb85cdcee1ca8cc9e61229f761d19bedc0e4066"
     },
     {
       "name": "XnxxGay.cs3",
@@ -86,5 +86,5 @@
       "sha256": "f9f704ff35f48c00b6e93efc57a6ca68c3ddae550c91faca944b4ab4f85ef7c1"
     }
   ],
-  "publishedAt": "2026-12-10T17:00:08Z"
+  "publishedAt": "2026-12-10T17:25:25Z"
 }
