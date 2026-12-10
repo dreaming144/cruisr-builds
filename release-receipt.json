@@ -1,6 +1,6 @@
 {
   "sourceRepository": "dreaming144/cruisr",
-  "sourceSha": "7f63fc1754d44fd4b63b176acb98428d3d165aee",
+  "sourceSha": "933690a592c2fb9eaf3443e7a454a9f87f3ff1f7",
   "targetRepository": "dreaming144/cruisr-builds",
   "targetBranch": "main",
   "artifactCount": 20,
@@ -23,7 +23,7 @@
     },
     {
       "name": "GayStream.cs3",
-      "sha256": "a05f35b0ddcf45d43f7641bfe3a0a9e10cd47479c1ad7be2b0930aa10bb0094a"
+      "sha256": "9c79ac928d0d2a1c6d43762ba09efa9edfd00b51c1e46e63f928a70052dd07cc"
     },
     {
       "name": "HStream.cs3",
@@ -86,5 +86,5 @@
       "sha256": "f9f704ff35f48c00b6e93efc57a6ca68c3ddae550c91faca944b4ab4f85ef7c1"
     }
   ],
-  "publishedAt": "2026-12-10T14:45:32Z"
+  "publishedAt": "2026-12-10T17:00:08Z"
 }
