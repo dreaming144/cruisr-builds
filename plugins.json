@@ -208,6 +208,22 @@
     "apiVersion": 1
   },
   {
+    "name": "ThisVidster",
+    "internalName": "ThisVidster",
+    "url": "https://raw.githubusercontent.com/dreaming144/cruisr-builds/main/ThisVidster.cs3",
+    "version": 1,
+    "status": 1,
+    "language": "en",
+    "authors": [
+      "cruisr"
+    ],
+    "tvTypes": [
+      "NSFW"
+    ],
+    "repositoryUrl": "https://github.com/dreaming144/cruisr-builds",
+    "apiVersion": 1
+  },
+  {
     "name": "Yaoi",
     "internalName": "Yaoi",
     "url": "https://raw.githubusercontent.com/dreaming144/cruisr-builds/main/Yaoi.cs3",
