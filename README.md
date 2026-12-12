@@ -8,4 +8,4 @@ Published extension artifacts and repository metadata.
 
 
 
-Built from commit: 76fec5037b3b7e5283b4b4aa909034457e00e898
+Built from commit: 30b74fbcc350337035d43d25b529275cf70a74b5

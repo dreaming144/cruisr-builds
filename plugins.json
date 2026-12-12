@@ -163,7 +163,7 @@
     "name": "JustTheGays",
     "internalName": "JustTheGays",
     "url": "https://raw.githubusercontent.com/dreaming144/cruisr-builds/main/JustTheGays.cs3",
-    "version": 12,
+    "version": 13,
     "status": 1,
     "language": "en",
     "authors": [
@@ -228,22 +228,6 @@
     "internalName": "BareBackTube",
     "url": "https://raw.githubusercontent.com/dreaming144/cruisr-builds/main/BareBackTube.cs3",
     "version": 1,
-    "status": 1,
-    "language": "en",
-    "authors": [
-      "cruisr"
-    ],
-    "tvTypes": [
-      "NSFW"
-    ],
-    "repositoryUrl": "https://github.com/dreaming144/cruisr-builds",
-    "apiVersion": 1
-  },
-  {
-    "name": "Yaoi",
-    "internalName": "Yaoi",
-    "url": "https://raw.githubusercontent.com/dreaming144/cruisr-builds/main/Yaoi.cs3",
-    "version": 25,
     "status": 1,
     "language": "en",
     "authors": [
@@ -339,7 +323,7 @@
     "name": "ZhenTube",
     "internalName": "ZhenTube",
     "url": "https://raw.githubusercontent.com/dreaming144/cruisr-builds/main/ZhenTube.cs3",
-    "version": 14,
+    "version": 15,
     "status": 1,
     "language": "en",
     "authors": [
