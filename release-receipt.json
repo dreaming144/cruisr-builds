@@ -1,94 +1,94 @@
 {
   "sourceRepository": "dreaming144/cruisr",
-  "sourceSha": "e9ad0d8988ee8070e37994947edcd54e7bcc2187",
+  "sourceSha": "66007ec42be4a18a144cf99e864bd2e65c389ceb",
   "targetRepository": "dreaming144/cruisr-builds",
   "targetBranch": "main",
   "artifactCount": 21,
   "artifacts": [
     {
       "name": "BareBackTube.cs3",
-      "sha256": "5e7d41c895c066652e613e79f7ddb24123bd8148c19b0cdf040a3c96896f064c"
+      "sha256": "3f01de81a571793f4018d5bc3d98cb8cb76003c10256f1696a53cf5b128ef2cd"
     },
     {
       "name": "BoyfriendTV.cs3",
-      "sha256": "6d5eb36ef66e2e9d8847f9053b1e3ef54609aad4478506d7a27fbb4580494724"
+      "sha256": "dbaa6beb2e59d2d521c4c30871c0337c0bf8c94fa73f13ce98b18b307a84b187"
     },
     {
       "name": "EPornerGay.cs3",
-      "sha256": "f279f89b236ac6422afa182ffce181820d037e1f7e362e83a0a58df264e6972b"
+      "sha256": "00240cf2d16e3a59933ee29e19856730af476f4d5505b30c0d94769d1412d503"
     },
     {
       "name": "Gay0Day.cs3",
-      "sha256": "dc655652bb90fa3156df02fbadddc0225caeea031bc6bda103262d038a807390"
+      "sha256": "bd6bdce42816b86c6581fa07efd541c884332f5bd25beb676cb2d3eab5931d3a"
     },
     {
       "name": "GayMaleTube.cs3",
-      "sha256": "dd17f1fba01d50a5995534a407f66cc1dd13be03b184c1b5616700aa1b3eac9c"
+      "sha256": "961696f6a741d2657861e88ed2749053408bb6643fdad1132dbaa757d1154ed6"
     },
     {
       "name": "GayStream.cs3",
-      "sha256": "bab4d748b2728d83acc873423f6002c31aaaec77843761c67d23ae399a451bb1"
+      "sha256": "e4c9bf018a4bf1709debdd609c40864acd81e54b3825f3f97bc92a33c898a33c"
     },
     {
       "name": "HStream.cs3",
-      "sha256": "596cba2c194c3005f71e3ddde6029fd454309a53ed379330047cb7049d6cd653"
+      "sha256": "68beda47b69f8ddc1554cd1a19e1ba5cf2f6979c149e97eba1423a224550a0c9"
     },
     {
       "name": "Hanime.cs3",
-      "sha256": "e301a7544022fdd985f8bc26fbd3184665d6ead7dfeb430037aed7c8dd98a792"
+      "sha256": "fded743a4d90b8ca44c8873254a61e57b049f1d118b70051a51063c03bcba395"
     },
     {
       "name": "HentaiMama.cs3",
-      "sha256": "d7a50bab4165878562a9e78293736b54b4fd8401dce9f865ef7b0cf9874a8899"
+      "sha256": "aa2b8aaee9349180d87383d39f7ccce4e3f264d4cfb401ed3710be0b13104095"
     },
     {
       "name": "Homo.cs3",
-      "sha256": "acd2cfa09d7c193196b8e764942099697ade971958b2b341dbd85313d9e34048"
+      "sha256": "8cd847a049db4766ab00e1beabe85e69a5abb0257b6c9edb89706b1f819c6c69"
     },
     {
       "name": "IceGayTube.cs3",
-      "sha256": "9565f925b88c7508610312e0c3bf2c4ae981e14d10c2aca3a65796af6807d15c"
+      "sha256": "e2aefca65ce96dfcca8b9750f305e8dcde17372b722f469c8da5336c0bc50294"
     },
     {
       "name": "JustTheGays.cs3",
-      "sha256": "0d1fe8cdb5bf97341ed79df980286007eda4f3a3d228bbe801e93fce824b2c3d"
+      "sha256": "0f166b3f1eaeb926a6be4f1ed3707cf2940c7614a7c3b117e2aecdd393830c5b"
     },
     {
       "name": "MachoTube.cs3",
-      "sha256": "c189dccb841564f9be4a32ce8344cd5ab6d037207aebb1abe17acf490a97752f"
+      "sha256": "d44d78aacef181f3ef496cfe044fb572335ecc968cc6bc3a32c8835fe8fd12c4"
     },
     {
       "name": "ManSurfer.cs3",
-      "sha256": "943c5f71ded3b215e50c086541e842dd853749873d3bd7c68c3a348e3d33359f"
+      "sha256": "762e0cc874fcf15ce7c8b696bfa2306a3bc50550af9350482473d9fa4d7f6099"
     },
     {
       "name": "SpankBangGay.cs3",
-      "sha256": "dc6cfa0a90ed8ef95737f22a8acc1c753b1d560776af8fad946d862084dbf54b"
+      "sha256": "df5dec56da134631e9199b9b44ede903f9b01ecd05b8a556b99dec3a944b9e77"
     },
     {
       "name": "TNAFlix.cs3",
-      "sha256": "dd38607e24e0e45fe1eb5d089ff5bdb084666a0c722c581fdcab7cda1c32a010"
+      "sha256": "9705e4dba79396b9bc17233c22e26da652d0bc06278de55936eb988d68db6c3f"
     },
     {
       "name": "ThisVid.cs3",
-      "sha256": "83a3c59c232e67171a128f73b66599b506365bc8beb9a165e3908ab3eb7dec1c"
+      "sha256": "03b345efb8e57b62385cb138e7859a365158ea88685c9201ff0111c3aad27ff4"
     },
     {
       "name": "ThisVidster.cs3",
-      "sha256": "cdc8a032d3588c02ac9fd2c79e974c422f219e8564d612f7003d64f857bfc249"
+      "sha256": "ba0d399f05588102c59483053a7937d9c7d2b642724943a44e24ca9b9cc890e4"
     },
     {
       "name": "XnxxGay.cs3",
-      "sha256": "ffe4368e3819796e1e22b1d1cfc1fdd6c8849a0cd7aeeffe18a26ef84baad0a5"
+      "sha256": "ee634a8311f28b9dd96f41be08021b13fee330c6361e1f27ed1558426407951a"
     },
     {
       "name": "XvideosGay.cs3",
-      "sha256": "aad7557b9d6772fe07392d19c709d7f273ebcd92e4564da2fda76338867d7500"
+      "sha256": "aaac53160ccb9ae88d3c5b87775f34d2ebdc4724b75c5848738b8d1b739808a6"
     },
     {
       "name": "ZhenTube.cs3",
-      "sha256": "ae78fb02364d3ec24b25d52d04fb0e3fb117244124ec25eab688d9a3a16c7dee"
+      "sha256": "d2596826b7c006ae4b3d59ec03fa8b319a90effaff1676314e71c6332cab1a51"
     }
   ],
-  "publishedAt": "2026-12-12T18:36:40Z"
+  "publishedAt": "2026-12-12T19:24:08Z"
 }
