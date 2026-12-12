@@ -1,13 +1,13 @@
 {
   "sourceRepository": "dreaming144/cruisr",
-  "sourceSha": "66007ec42be4a18a144cf99e864bd2e65c389ceb",
+  "sourceSha": "64d381e360fbacc5d9932fb8106783ace8b559c6",
   "targetRepository": "dreaming144/cruisr-builds",
   "targetBranch": "main",
   "artifactCount": 21,
   "artifacts": [
     {
       "name": "BareBackTube.cs3",
-      "sha256": "3f01de81a571793f4018d5bc3d98cb8cb76003c10256f1696a53cf5b128ef2cd"
+      "sha256": "bb6bf4fff5f463f2c963f4fe28cf133780600c8f9b0493119a9491175690ce34"
     },
     {
       "name": "BoyfriendTV.cs3",
@@ -90,5 +90,5 @@
       "sha256": "d2596826b7c006ae4b3d59ec03fa8b319a90effaff1676314e71c6332cab1a51"
     }
   ],
-  "publishedAt": "2026-12-12T19:24:08Z"
+  "publishedAt": "2026-12-12T20:00:00Z"
 }
