@@ -1,6 +1,6 @@
 {
   "sourceRepository": "dreaming144/cruisr",
-  "sourceSha": "58831e6ab1d392abdd1fa7ae9e07e1b18b62f6e8",
+  "sourceSha": "1b1109639e942ac0b1eb4ec0630c9ffe100872c6",
   "targetRepository": "dreaming144/cruisr-builds",
   "targetBranch": "main",
   "artifactCount": 21,
@@ -90,5 +90,5 @@
       "sha256": "d2596826b7c006ae4b3d59ec03fa8b319a90effaff1676314e71c6332cab1a51"
     }
   ],
-  "publishedAt": "2026-12-16T11:56:50Z"
+  "publishedAt": "2026-12-18T12:46:36Z"
 }
