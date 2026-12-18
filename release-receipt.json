@@ -1,6 +1,6 @@
 {
   "sourceRepository": "dreaming144/cruisr",
-  "sourceSha": "1b1109639e942ac0b1eb4ec0630c9ffe100872c6",
+  "sourceSha": "dfeaa6e165eda356d03066b11f7c434b7fe1377f",
   "targetRepository": "dreaming144/cruisr-builds",
   "targetBranch": "main",
   "artifactCount": 21,
@@ -71,11 +71,11 @@
     },
     {
       "name": "ThisVid.cs3",
-      "sha256": "03b345efb8e57b62385cb138e7859a365158ea88685c9201ff0111c3aad27ff4"
+      "sha256": "f4ee3db993a9606cf6add8ce2c4af8d77c455c262fdbbdfe641611c70d501145"
     },
     {
       "name": "ThisVidster.cs3",
-      "sha256": "1282fae3a22f60d7eb1d2f92b721dd2c34b1aa1ddd76c30d5548083810f2ff45"
+      "sha256": "7a1d1308348319f5e6967177dc9aaaa8ee1166e4abc9127363c95aec48634ea6"
     },
     {
       "name": "XnxxGay.cs3",
@@ -90,5 +90,5 @@
       "sha256": "d2596826b7c006ae4b3d59ec03fa8b319a90effaff1676314e71c6332cab1a51"
     }
   ],
-  "publishedAt": "2026-12-18T12:46:36Z"
+  "publishedAt": "2026-12-18T21:33:24Z"
 }
