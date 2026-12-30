@@ -1,9 +1,9 @@
 {
   "sourceRepository": "dreaming144/cruisr",
-  "sourceSha": "28bdbac41c9cfd4e439395be9027b484586e7ee1",
+  "sourceSha": "9987396ac40221e371476d072191525ec9f2ff10",
   "targetRepository": "dreaming144/cruisr-builds",
   "targetBranch": "main",
-  "artifactCount": 21,
+  "artifactCount": 27,
   "artifacts": [
     {
       "name": "BareBackTube.cs3",
@@ -12,6 +12,10 @@
     {
       "name": "BoyfriendTV.cs3",
       "sha256": "0c5edd292e00f911719e96feaa2dea8d653ba2e5e55a83a9ef0f122bcd4c8499"
+    },
+    {
+      "name": "EPorner.cs3",
+      "sha256": "d6dffde8bb572e27651c9d10dd37eee31a05b1b36d3472d554c430a7718bdfcc"
     },
     {
       "name": "EPornerGay.cs3",
@@ -62,6 +66,10 @@
       "sha256": "420dd3a3e50e2e3d344b466b1957d63f941dfdcc301ce119a0d109de2a7dde96"
     },
     {
+      "name": "SpankBang.cs3",
+      "sha256": "c15370c017dd3a3454bead82d688678d7eaf456317e412f8f45258270f203636"
+    },
+    {
       "name": "SpankBangGay.cs3",
       "sha256": "1da31b206bea0332505f9f4fe01ae056e13c5089057ea571d91ebd85279c14d2"
     },
@@ -70,16 +78,32 @@
       "sha256": "27c055e8b5fdefbb926976a0e9b73cb256262c28e33ece775503d82dc74fc311"
     },
     {
+      "name": "TNAFlixStraight.cs3",
+      "sha256": "3028ac23ee14076310cbd1b84d2ba96b99858108a645dae328acef265c7fd770"
+    },
+    {
       "name": "ThisVid.cs3",
       "sha256": "d6b3868f2212809aa4468cb1e1032a0fd6de6cdd772495a95ce884d8d97a71e6"
+    },
+    {
+      "name": "ThisVidStraight.cs3",
+      "sha256": "cf52d946f46c23d3703cd0dca207ece58485bc7e2b7854ca8644dd2541b7024e"
     },
     {
       "name": "ThisVidster.cs3",
       "sha256": "16fb09e97654d9dd73540be516944b4e3b01f2d700460483e238d5e49beff897"
     },
     {
+      "name": "Xnxx.cs3",
+      "sha256": "c7a1e786a2efe537fe18e61c2deb8a6671eac740888e0414e2812694a9a5c53a"
+    },
+    {
       "name": "XnxxGay.cs3",
       "sha256": "d31ba182abeb83ebd03f7bd76809c6f3332b3b2a5da3436a594f6b53457a799c"
+    },
+    {
+      "name": "Xvideos.cs3",
+      "sha256": "8ca77d798b5a183b39da4fe4eba6a383a3a1e867a97fda96877100273ca7e994"
     },
     {
       "name": "XvideosGay.cs3",
@@ -90,5 +114,5 @@
       "sha256": "6af256277836ce968e7b0a1425e578aa01d66e8a6503abd5dc2a6252be744a81"
     }
   ],
-  "publishedAt": "2026-12-19T20:12:08Z"
+  "publishedAt": "2026-12-30T15:52:03Z"
 }
